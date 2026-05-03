@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICE_QUIZ Combined HTML</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-home">
+    <script>document.documentElement.classList.add('js');</script>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="site-header__inner">
+            <a class="brand" href="index.html">
+                <span class="brand__mark" aria-hidden="true">◆</span>
+                <span class="brand__text">ICE_QUIZ</span>
+            </a>
+            <div class="header-nav">
+                <nav class="nav-main" aria-label="Primary">
+                    <ul class="nav-main__list">
+                        <li><a href="index.html" aria-current="page">Home</a></li>
+                        <li><a href="#subjects">Subjects</a></li>
+                    </ul>
+                </nav>
+                <div class="nav-auth" role="navigation" aria-label="Account">
+                    <a class="btn btn--nav-ghost" href="#login">Log in</a>
+                    <a class="btn btn--nav-primary" href="#register">Sign up</a>
+                    <a class="btn btn--nav-ghost nav-auth__profile" href="#profile">👤 Profile</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main id="main" class="main-wrap">
+        <!-- Home Page Content -->
+        <section class="hero-section">
+            <div class="hero-container hero-container--simple">
+                <div class="hero-content">
+                    <h1 class="hero-title">Welcome to ICE_QUIZ</h1>
+                    <p class="hero-subtitle">Practice quizzes anytime, improve your skills, and excel in your studies with our interactive learning platform.</p>
+                    <div class="hero-buttons">
+                        <a href="#subjects" class="btn btn--primary btn--large">Start Quiz</a>
+                        <a href="#subjects" class="btn btn--secondary btn--large">Explore Subjects</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="why-section">
+            <div class="container">
+                <h2 class="section-title">Why Use ICE QUIZ</h2>
+                <div class="features-grid">
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="9" stroke="#3b82f6" stroke-width="2" fill="none"/>
+                                <path d="M12 6v6l4 2" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Practice Anytime</h3>
+                        <p class="feature-description">Access quizzes 24/7 from any device. Learn at your own pace.</p>
+                    </div>
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3 3v18h18" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M18 9l-5 5-3-3-5 5" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Improve Skills</h3>
+                        <p class="feature-description">Track your progress and enhance your knowledge with targeted quizzes.</p>
+                    </div>
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Fast & Simple</h3>
+                        <p class="feature-description">Quick setup, instant results, and easy-to-use interface.</p>
+                    </div>
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2" stroke="#8b5cf6" stroke-width="2"/>
+                                <line x1="8" y1="21" x2="16" y2="21" stroke="#8b5cf6" stroke-width="2"/>
+                                <line x1="12" y1="17" x2="12" y2="21" stroke="#8b5cf6" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Clean Environment</h3>
+                        <p class="feature-description">Distraction-free learning experience focused on your success.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="students-section simple-section">
+            <div class="container">
+                <div class="section-simple">
+                    <h2 class="section-title">Interactive Quizzes for Students</h2>
+                    <p class="section-description">Help students master key concepts with quizzes designed to test understanding and critical thinking. Engage learners with interactive questions that make learning fun and effective.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="professional-section simple-section">
+            <div class="container">
+                <div class="section-simple">
+                    <h2 class="section-title">Professional Skill Quizzes</h2>
+                    <p class="section-description">Boost your professional knowledge and skills with quizzes tailored for work or career development. Track progress, improve retention, and make learning practical and engaging.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Page Content -->
+        <section id="contact" class="page-section">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <ol class="breadcrumb__list">
+                    <li><a href="index.html">Home</a></li>
+                    <li aria-current="page">Contact</li>
+                </ol>
+            </nav>
+
+            <header class="contact-hero">
+                <h1 class="contact-hero__title">Contact</h1>
+                <p class="contact-hero__lead">Get in touch using any of the details below.</p>
+            </header>
+
+            <section class="contact-card card-surface" aria-labelledby="contact-details-heading">
+                <h2 id="contact-details-heading" class="visually-hidden">Contact details</h2>
+                <dl class="contact-dl">
+                    <div>
+                        <dt>Name</dt>
+                        <dd>Porosh Ullah</dd>
+                    </div>
+                    <div>
+                        <dt>Phone</dt>
+                        <dd><a href="tel:+8801861213123">+8801861213123</a></dd>
+                    </div>
+                    <div>
+                        <dt>WhatsApp</dt>
+                        <dd><a href="https://wa.me/8801861213123" target="_blank" rel="noopener noreferrer">+8801861213123</a></dd>
+                    </div>
+                    <div>
+                        <dt>Email</dt>
+                        <dd><a href="mailto:poroshullah2003@gmail.com">poroshullah2003@gmail.com</a></dd>
+                    </div>
+                </dl>
+            </section>
+
+            <p class="back-row">
+                <a class="text-link" href="index.html">← Back to home</a>
+            </p>
+        </section>
+
+        <!-- Login Page Content -->
+        <section id="login" class="auth-panel">
+            <div class="auth-card">
+                <h1 class="auth-card__title">Log in</h1>
+                <p class="auth-card__lead">Welcome back. Sign in to track your progress on ICE_QUIZ.</p>
+
+                <form class="auth-form" method="post" action="login.php" autocomplete="on" novalidate>
+                    <input type="hidden" name="csrf" value="">
+
+                    <div class="form-field">
+                        <label for="email-login">Email</label>
+                        <input type="email" id="email-login" name="email" required autocomplete="email">
+                    </div>
+                    <div class="form-field">
+                        <label for="password-login">Password</label>
+                        <input type="password" id="password-login" name="password" required autocomplete="current-password">
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--block">Log in</button>
+                </form>
+
+                <p class="auth-card__footer">No account yet? <a href="#register">Sign up</a></p>
+            </div>
+        </section>
+
+        <!-- Register Page Content -->
+        <section id="register" class="auth-panel">
+            <div class="auth-card">
+                <h1 class="auth-card__title">Create an account</h1>
+                <p class="auth-card__lead">Save your profile securely. Passwords are stored hashed — we never keep plain text.</p>
+
+                <form class="auth-form" method="post" action="register.php" autocomplete="on" novalidate>
+                    <input type="hidden" name="csrf" value="">
+
+                    <div class="form-field">
+                        <label for="display_name">Display name <span class="optional">(optional)</span></label>
+                        <input type="text" id="display_name" name="display_name" maxlength="80" autocomplete="nickname">
+                    </div>
+                    <div class="form-field">
+                        <label for="email-register">Email</label>
+                        <input type="email" id="email-register" name="email" required autocomplete="email">
+                    </div>
+                    <div class="form-field">
+                        <label for="password-register">Password</label>
+                        <input type="password" id="password-register" name="password" required minlength="8" autocomplete="new-password" aria-describedby="pw-hint">
+                        <p id="pw-hint" class="field-hint">At least 8 characters.</p>
+                    </div>
+                    <div class="form-field">
+                        <label for="password_confirm">Confirm password</label>
+                        <input type="password" id="password_confirm" name="password_confirm" required minlength="8" autocomplete="new-password">
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--block">Sign up</button>
+                </form>
+
+                <p class="auth-card__footer">Already have an account? <a href="#login">Log in</a></p>
+            </div>
+        </section>
+
+        <!-- Subjects Page Content -->
+        <section id="subjects" class="page-section">
+            <header class="page-hero page-hero--compact">
+                <p class="eyebrow">Choose your area</p>
+                <h1 class="page-hero__title">Browse subjects</h1>
+                <p class="page-hero__lead">Pick a subject, then take its five-question quiz.</p>
+            </header>
+
+            <section class="section" aria-labelledby="subjects-heading">
+                <div class="section__head">
+                    <h2 id="subjects-heading" class="section__title">Subjects</h2>
+                    <p class="section__desc">Four subjects — each quiz has five questions.</p>
+                </div>
+                <ul class="subject-grid">
+                    <li>
+                        <a class="subject-card subject-card--web" href="#subject-web">
+                            <span class="subject-card__icon" aria-hidden="true">💻</span>
+                            <span class="subject-card__label">Web Programming</span>
+                            <span class="subject-card__hint">HTML, CSS, JavaScript, and how web pages are built.</span>
+                            <span class="subject-card__cta">View quizzes <span aria-hidden="true">→</span></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="subject-card subject-card--architecture" href="#subject-architecture">
+                            <span class="subject-card__icon" aria-hidden="true">🖥️</span>
+                            <span class="subject-card__label">Computer Architecture and Microcontroller Design</span>
+                            <span class="subject-card__hint">CPU, memory, binary basics, and what a microcontroller is.</span>
+                            <span class="subject-card__cta">View quizzes <span aria-hidden="true">→</span></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="subject-card subject-card--dbms" href="#subject-dbms">
+                            <span class="subject-card__icon" aria-hidden="true">🗄️</span>
+                            <span class="subject-card__label">Database Management System</span>
+                            <span class="subject-card__hint">Tables, rows, SQL, and how a DBMS stores data.</span>
+                            <span class="subject-card__cta">View quizzes <span aria-hidden="true">→</span></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="subject-card subject-card--signals" href="#subject-signals">
+                            <span class="subject-card__icon" aria-hidden="true">📡</span>
+                            <span class="subject-card__label">Signals and System</span>
+                            <span class="subject-card__hint">Analog vs digital, inputs and outputs, and simple signal ideas.</span>
+                            <span class="subject-card__cta">View quizzes <span aria-hidden="true">→</span></span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <p class="back-row">
+                <a class="text-link" href="index.html">← Back to home</a>
+            </p>
+        </section>
+
+        <!-- Individual Subject Page Content -->
+        <section id="subject-web" class="page-section">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <ol class="breadcrumb__list">
+                    <li><a href="#subjects">Subjects</a></li>
+                    <li aria-current="page">Web Programming</li>
+                </ol>
+            </nav>
+
+            <section class="page-intro page-intro--accent-web">
+                <h1 class="page-intro__title">Web Programming</h1>
+                <p class="page-intro__text">HTML, CSS, JavaScript, and how web pages are built.</p>
+            </section>
+
+            <section class="section section--subject-quiz" aria-labelledby="quiz-start-heading">
+                <h2 id="quiz-start-heading" class="section__title">Quiz</h2>
+                <p class="section__desc">Five multiple-choice questions. A countdown timer (about 8 minutes) runs while you take the quiz. Your score is shown at the end.</p>
+                <p class="subject-quiz-cta">
+                    <a class="btn btn--primary" href="#quiz-web">Start quiz</a>
+                </p>
+                <p class="back-row">
+                    <a class="text-link" href="#subjects">← All subjects</a>
+                </p>
+            </section>
+        </section>
+
+        <!-- Quiz Page Content -->
+        <section id="quiz-web" class="page-section">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <ol class="breadcrumb__list">
+                    <li><a href="#subjects">Subjects</a></li>
+                    <li><a href="#subject-web">Web Programming</a></li>
+                    <li aria-current="page">Quiz</li>
+                </ol>
+            </nav>
+
+            <div class="quiz-shell" data-quiz-shell data-quiz-time-limit="480">
+                <header class="quiz-head">
+                    <div class="quiz-head__titles">
+                        <p class="eyebrow">Web Programming</p>
+                        <h1 class="quiz-head__title">Web Programming</h1>
+                    </div>
+                    <div class="quiz-head__meta">
+                        <div class="quiz-timer" role="timer" aria-live="polite" aria-atomic="true">
+                            <span class="quiz-timer__label">Time left</span>
+                            <span class="quiz-timer__value" data-quiz-timer-remain>—</span>
+                            <div class="quiz-timer__track" aria-hidden="true">
+                                <span class="quiz-timer__fill" data-quiz-timer-bar style="width:100%"></span>
+                            </div>
+                        </div>
+                        <div class="quiz-progress" role="status" aria-live="polite">
+                            <span class="quiz-progress__label">Progress</span>
+                            <div class="quiz-progress__bar" aria-hidden="true"><span class="quiz-progress__fill" data-progress-fill style="width:0%"></span></div>
+                            <span class="quiz-progress__text"><span data-progress-current>1</span> / 5</span>
+                        </div>
+                    </div>
+                </header>
+
+                <form class="quiz-form" method="post" action="results.php" data-quiz-form novalidate>
+                    <input type="hidden" name="subject" value="web">
+                    <input type="hidden" name="time_elapsed" value="0" data-quiz-time-elapsed>
+
+                    <fieldset class="quiz-step is-active" data-quiz-step="0">
+                        <legend class="quiz-step__legend">Question 1 of 5</legend>
+                        <p class="quiz-question">What does HTML stand for?</p>
+                        <div class="quiz-options" role="radiogroup" aria-labelledby="q-0-label">
+                            <p id="q-0-label" class="visually-hidden">Choose one answer.</p>
+                            <label class="quiz-option">
+                                <input type="radio" name="answers[0]" value="0" required>
+                                <span class="quiz-option__text">HyperText Markup Language</span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="answers[0]" value="1">
+                                <span class="quiz-option__text">High Tech Modern Language</span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="answers[0]" value="2">
+                                <span class="quiz-option__text">Hyperlink Transfer Mode</span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="answers[0]" value="3">
+                                <span class="quiz-option__text">Home Tool Markup Language</span>
+                            </label>
+                        </div>
+                        <div class="quiz-nav">
+                            <span></span>
+                            <button type="button" class="btn btn--primary" data-quiz-next>Next</button>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="quiz-step" data-quiz-step="1">
+                        <legend class="quiz-step__legend">Question 2 of 5</legend>
+                        <p class="quiz-question">Which tag is usually used for the main heading on a page?</p>
+                        <div class="quiz-options" role="radiogroup" aria-labelledby="q-1-label">
+                            <p id="q-1-label" class="visually-hidden">Choose one answer.</p>
+                            <label class="quiz-option">
+                                <input type="radio" name="answers[1]" value="0" required>
+                                <span class="quiz-option__text">h1</span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="answers[1]" value="1">
+                                <span class="quiz-option__text">p</span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="answers[1]" value="2">
+                                <span class="quiz-option__text">div</span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="answers[1]" value="3">
+                                <span class="quiz-option__text">span</span>
+                            </label>
+                        </div>
+                        <div class="quiz-nav">
+                            <button type="button" class="btn btn--ghost" data-quiz-prev>Back</button>
+                            <button type="button" class="btn btn--primary" data-quiz-next>Next</button>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="quiz-step" data-quiz-step="2">
+                        <legend class="quiz-step__legend">Question 3 of 5</legend>
+                        <p class="quiz-question">What is CSS mainly used for?</p>
+                        <div class="quiz-options" role="radiogroup" aria-labelledby="q-2-label">
+                            <p id="q-2-label" class="visually-hidden">Choose one answer.</p>
+                            <label class="quiz-option">
+                                <input type="radio" name="answers[2]" value="0" required>
+                                <span class="quiz-option__text">Styling and layout</span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="answers[2]" value="1">
+                                <span class="quiz-option__text">Running a database</span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="answers[2]" value="2">
+                                <span class="quiz-option__text">Compiling the server</span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="answers[2]" value="3">
+                                <span class="quiz-option__text">Sending email</span>
+                            </label>
+                        </div>
+                        <div class="quiz-nav">
+                            <button type="button" class="btn btn--ghost" data-quiz-prev>Back</button>
+                            <button type="button" class="btn btn--primary" data-quiz-next>Next</button>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="quiz-step" data-quiz-step="3">
+                        <legend class="quiz-step__legend">Question 4 of 5</legend>
+                        <p class="quiz-question">Which language is most often used to add interactivity in the browser?</p>
+                        <div class="quiz-options" role="radiogroup" aria-labelledby="q-3-label">
+                            <p id="q-3-label" class="visually-hidden">Choose one answer.</p>
+                            <label class="quiz-option">
+                                <input type="radio" name="answers[3]" value="0" required>
+                                <span class="quiz-option__text">JavaScript</span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="answers[3]" value="1">
+                                <span class="quiz-option__text">HTML</span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="answers[3]" value="2">
+                                <span class="quiz-option__text">CSS</span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="answers[3]" value="3">
+                                <span class="quiz-option__text">SQL</span>
+                            </label>
+                        </div>
+                        <div class="quiz-nav">
+                            <button type="button" class="btn btn--ghost" data-quiz-prev>Back</button>
+                            <button type="button" class="btn btn--primary" data-quiz-next>Next</button>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="quiz-step" data-quiz-step="4">
+                        <legend class="quiz-step__legend">Question 5 of 5</legend>
+                        <p class="quiz-question">Which file extension is common for an HTML page?</p>
+                        <div class="quiz-options" role="radiogroup" aria-labelledby="q-4-label">
+                            <p id="q-4-label" class="visually-hidden">Choose one answer.</p>
+                            <label class="quiz-option">
+                                <input type="radio" name="answers[4]" value="0" required>
+                                <span class="quiz-option__text">.html</span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="answers[4]" value="1">
+                                <span class="quiz-option__text">.css</span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="answers[4]" value="2">
+                                <span class="quiz-option__text">.jpg</span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="answers[4]" value="3">
+                                <span class="quiz-option__text">.py</span>
+                            </label>
+                        </div>
+                        <div class="quiz-nav">
+                            <button type="button" class="btn btn--ghost" data-quiz-prev>Back</button>
+                            <button type="submit" class="btn btn--primary">Submit answers</button>
+                        </div>
+                    </fieldset>
+                </form>
+            </div>
+
+            <p class="back-row quiz-back">
+                <a class="text-link" href="#subject-web">← Back to Web Programming</a>
+            </p>
+        </section>
+
+        <!-- Results Page Content -->
+        <section id="results-web" class="page-section">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <ol class="breadcrumb__list">
+                    <li><a href="#subjects">Subjects</a></li>
+                    <li><a href="#subject-web">Web Programming</a></li>
+                    <li aria-current="page">Results</li>
+                </ol>
+            </nav>
+
+            <section class="results-hero" aria-labelledby="results-title">
+                <h1 id="results-title" class="results-hero__title">Quiz complete</h1>
+                <p class="results-hero__quiz">Web Programming</p>
+                <div class="score-ring" style="--score: 80;">
+                    <div class="score-ring__inner">
+                        <span class="score-ring__value">80%</span>
+                        <span class="score-ring__sub">4 / 5 correct</span>
+                    </div>
+                </div>
+                <p class="results-hero__msg">Excellent work — strong grasp of this set.</p>
+            </section>
+
+            <section class="section review-section" aria-labelledby="review-heading">
+                <h2 id="review-heading" class="section__title">Review</h2>
+                <ol class="review-list">
+                    <li class="review-item review-item--ok">
+                        <p class="review-item__q"><span class="review-item__n">1.</span> What does HTML stand for?</p>
+                        <p class="review-item__status"><span class="badge badge--ok">Correct</span></p>
+                    </li>
+                    <li class="review-item review-item--miss">
+                        <p class="review-item__q"><span class="review-item__n">2.</span> Which tag is usually used for the main heading on a page?</p>
+                        <p class="review-item__status"><span class="badge badge--miss">Incorrect</span></p>
+                        <ul class="review-item__answers">
+                            <li><span class="label">Your answer:</span> p</li>
+                            <li><span class="label">Correct answer:</span> h1</li>
+                        </ul>
+                    </li>
+                    <li class="review-item review-item--ok">
+                        <p class="review-item__q"><span class="review-item__n">3.</span> What is CSS mainly used for?</p>
+                        <p class="review-item__status"><span class="badge badge--ok">Correct</span></p>
+                    </li>
+                    <li class="review-item review-item--ok">
+                        <p class="review-item__q"><span class="review-item__n">4.</span> Which language is most often used to add interactivity in the browser?</p>
+                        <p class="review-item__status"><span class="badge badge--ok">Correct</span></p>
+                    </li>
+                    <li class="review-item review-item--ok">
+                        <p class="review-item__q"><span class="review-item__n">5.</span> Which file extension is common for an HTML page?</p>
+                        <p class="review-item__status"><span class="badge badge--ok">Correct</span></p>
+                    </li>
+                </ol>
+            </section>
+
+            <p class="results-actions">
+                <a class="btn btn--primary" href="#quiz-web">Retake quiz</a>
+                <a class="btn btn--ghost" href="#subject-web">Back to Web Programming</a>
+                <a class="text-link" href="#subjects">All subjects</a>
+            </p>
+        </section>
+
+        <!-- Profile Page Content -->
+        <section id="profile" class="page-section">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <ol class="breadcrumb__list">
+                    <li><a href="index.html">Home</a></li>
+                    <li aria-current="page">Profile</li>
+                </ol>
+            </nav>
+
+            <div class="profile-page-bg">
+                <div class="profile-layout">
+                    <header class="profile-hero" aria-labelledby="profile-title">
+                        <div class="profile-hero__glow" aria-hidden="true"></div>
+                        <div class="profile-hero__inner">
+                            <div class="profile-hero__intro">
+                                <p class="profile-hero__eyebrow">Your account</p>
+                                <h1 id="profile-title" class="profile-hero__title">Hello, Porosh</h1>
+                                <p class="profile-hero__lede">Track your progress, review past quizzes, and keep learning.</p>
+                            </div>
+                            <div class="profile-hero__avatar-wrap">
+                                <div class="profile-hero__avatar" aria-hidden="true">P</div>
+                            </div>
+                        </div>
+                    </header>
+
+                    <section class="profile-block profile-block--contact" aria-labelledby="profile-contact-heading">
+                        <h2 id="profile-contact-heading" class="profile-block__title">Contact &amp; profile</h2>
+                        <p class="profile-block__lead">Your name, email, and ways to reach you — all in one place.</p>
+                        <div class="profile-contact-panel">
+                            <ul class="profile-contact-list">
+                                <li class="profile-contact-item">
+                                    <span class="profile-icon-badge profile-icon-badge--user" aria-hidden="true"><span class="profile-icon-badge__inner">👤</span></span>
+                                    <div class="profile-contact-item__body">
+                                        <span class="profile-contact-item__label">Display name</span>
+                                        <span class="profile-contact-item__value">Porosh Ullah</span>
+                                    </div>
+                                </li>
+                                <li class="profile-contact-item">
+                                    <span class="profile-icon-badge profile-icon-badge--mail" aria-hidden="true"><span class="profile-icon-badge__inner">✉️</span></span>
+                                    <div class="profile-contact-item__body">
+                                        <span class="profile-contact-item__label">Email</span>
+                                        <a class="profile-contact-item__link profile-contact-item__link--mono" href="mailto:poroshullah2003@gmail.com">poroshullah2003@gmail.com</a>
+                                    </div>
+                                </li>
+                                <li class="profile-contact-item">
+                                    <span class="profile-icon-badge profile-icon-badge--date" aria-hidden="true"><span class="profile-icon-badge__inner">📅</span></span>
+                                    <div class="profile-contact-item__body">
+                                        <span class="profile-contact-item__label">Member since</span>
+                                        <span class="profile-contact-item__value">Jan 1, 2026 at 12:00 PM</span>
+                                    </div>
+                                </li>
+                                <li class="profile-contact-item">
+                                    <span class="profile-icon-badge profile-icon-badge--phone" aria-hidden="true"><span class="profile-icon-badge__inner">📞</span></span>
+                                    <div class="profile-contact-item__body">
+                                        <span class="profile-contact-item__label">Phone</span>
+                                        <a class="profile-contact-item__link" href="tel:+8801861213123">+8801861213123</a>
+                                    </div>
+                                </li>
+                                <li class="profile-contact-item">
+                                    <span class="profile-icon-badge profile-icon-badge--wa" aria-hidden="true"><span class="profile-icon-badge__inner">💬</span></span>
+                                    <div class="profile-contact-item__body">
+                                        <span class="profile-contact-item__label">WhatsApp</span>
+                                        <a class="profile-contact-item__link" href="https://wa.me/8801861213123" target="_blank" rel="noopener noreferrer">+8801861213123</a>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    <section class="profile-block profile-metrics" aria-labelledby="stats-heading">
+                        <div class="profile-metrics__head">
+                            <h2 id="stats-heading" class="profile-metrics__title"><span class="profile-section-emoji" aria-hidden="true">📊</span> Quiz insights</h2>
+                            <p class="profile-metrics__desc">How you’ve been doing on quizzes completed while signed in.</p>
+                        </div>
+                        <div class="profile-metrics__grid">
+                            <div class="profile-metric profile-metric--attempts">
+                                <div class="profile-metric__ring" aria-hidden="true"></div>
+                                <div class="profile-metric__body">
+                                    <span class="profile-metric__value">0</span>
+                                    <span class="profile-metric__label"><span class="profile-metric__emoji" aria-hidden="true">📚</span> Quizzes completed</span>
+                                </div>
+                            </div>
+                            <div class="profile-metric profile-metric--average">
+                                <div class="profile-metric__chart" style="--avg: 0;" aria-hidden="true">
+                                    <div class="profile-metric__chart-inner">
+                                        <span class="profile-metric__chart-placeholder">—</span>
+                                    </div>
+                                </div>
+                                <div class="profile-metric__body">
+                                    <span class="profile-metric__value profile-metric__value--secondary">—</span>
+                                    <span class="profile-metric__label"><span class="profile-metric__emoji" aria-hidden="true">🎯</span> Average score</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="profile-block profile-activity" aria-labelledby="history-heading">
+                        <div class="profile-activity__head">
+                            <h2 id="history-heading" class="profile-activity__title"><span class="profile-section-emoji" aria-hidden="true">📝</span> Recent activity</h2>
+                            <p class="profile-activity__desc">Latest attempts — scan scores at a glance with color cues and badges.</p>
+                        </div>
+                        <div class="profile-empty card-surface">
+                            <p class="profile-empty__title">No quizzes yet</p>
+                            <p class="profile-empty__text">Your finished quizzes will show up here with scores and times.</p>
+                            <a class="btn btn--primary profile-empty__cta" href="#subjects">Explore subjects</a>
+                        </div>
+                    </section>
+
+                    <p class="profile-back">
+                        <a class="text-link" href="index.html">← Back to home</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <p class="site-footer__text">&copy; 2026 ICE QUIZ. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="main.js" defer></script>
+    <script src="quiz.js" defer></script>
+</body>
+</html>
